@@ -1,0 +1,2 @@
+total_ms,ms_per_strike,max_exact_err,min_density,min_calendar_slack,alpha_monotone,total_3p_intervals,pct_3p
+45.85883766412735,0.04168985242193395,2.0477378203973258e-16,0.0036649218527420578,4.345705118424803e-06,True,0,0.0
